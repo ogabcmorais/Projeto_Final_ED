@@ -1,0 +1,6 @@
+4 4 
+Calculo1 Fisica1 Fisica2 Fisica3
+Calculo1 Fisica1
+Fisica1 Fisica2
+Fisica2 Fisica3
+Fisica3 Fisica1

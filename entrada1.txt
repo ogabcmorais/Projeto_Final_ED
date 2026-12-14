@@ -1,0 +1,7 @@
+6 5
+Calculo1 IntroProg MatDiscreta Calculo2 EstDados Grafos
+Calculo1 Calculo2
+IntroProg EstDados
+MatDiscreta EstDados
+MatDiscreta Grafos
+EstDados Grafos
